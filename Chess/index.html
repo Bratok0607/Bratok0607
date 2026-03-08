@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chess Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Chess</h1>
+
+    <div class="game-info">
+      <div id="status" class="status">White's turn</div>
+      <div class="controls">
+        <button id="new-game-btn">New Game</button>
+        <button id="undo-btn">Undo</button>
+      </div>
+    </div>
+
+    <div class="board-wrapper">
+      <div class="rank-labels" id="rank-labels"></div>
+      <div>
+        <div id="board" class="board"></div>
+        <div class="file-labels" id="file-labels"></div>
+      </div>
+    </div>
+
+    <div class="captured">
+      <div class="captured-section">
+        <span class="captured-label">Captured by White:</span>
+        <span id="captured-white"></span>
+      </div>
+      <div class="captured-section">
+        <span class="captured-label">Captured by Black:</span>
+        <span id="captured-black"></span>
+      </div>
+    </div>
+
+    <div id="promotion-modal" class="modal hidden">
+      <div class="modal-content">
+        <h3>Promote Pawn</h3>
+        <div class="promotion-pieces" id="promotion-pieces"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="chess.js"></script>
+</body>
+</html>
